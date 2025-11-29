@@ -1,0 +1,722 @@
+2025-11-28 17:24:41,023 - mcp.server.lowlevel.server - DEBUG - Initializing server 'ExpenseTracker'
+2025-11-28 17:24:41,023 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-28 17:24:41,024 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-28 17:24:41,024 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-28 17:24:41,024 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-28 17:24:41,024 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-28 17:24:41,024 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-28 17:24:41,024 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-28 17:24:41,046 - server_module - INFO - Tasks table Initiated....
+2025-11-28 17:25:08,017 - mcp.server.lowlevel.server - DEBUG - Initializing server 'ExpenseTracker'
+2025-11-28 17:25:08,018 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-28 17:25:08,018 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-28 17:25:08,018 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-28 17:25:08,018 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-28 17:25:08,018 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-28 17:25:08,018 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-28 17:25:08,019 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-28 17:25:08,025 - server_module - INFO - Tasks table Initiated....
+2025-11-28 17:25:23,168 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 17:25:23,168 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 17:25:23,169 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:26:07,236 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 17:26:07,237 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 17:26:07,250 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:32:18,155 - mcp.server.lowlevel.server - DEBUG - Initializing server 'ExpenseTracker'
+2025-11-28 17:32:18,156 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-28 17:32:18,156 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-28 17:32:18,156 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-28 17:32:18,156 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-28 17:32:18,156 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-28 17:32:18,156 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-28 17:32:18,156 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-28 17:32:18,167 - server_module - INFO - Tasks table Initiated....
+2025-11-28 17:32:32,574 - mcp.server.lowlevel.server - DEBUG - Initializing server 'ExpenseTracker'
+2025-11-28 17:32:32,574 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-28 17:32:32,574 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-28 17:32:32,574 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-28 17:32:32,574 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-28 17:32:32,574 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-28 17:32:32,574 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-28 17:32:32,575 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-28 17:32:32,580 - server_module - INFO - Tasks table Initiated....
+2025-11-28 17:32:36,447 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 17:32:36,447 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 17:32:36,448 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:32:41,492 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 17:32:41,492 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 17:32:41,739 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:33:24,626 - mcp.server.lowlevel.server - DEBUG - Initializing server 'ExpenseTracker'
+2025-11-28 17:33:24,626 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-28 17:33:24,626 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-28 17:33:24,626 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-28 17:33:24,627 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-28 17:33:24,627 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-28 17:33:24,627 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-28 17:33:24,627 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-28 17:33:24,630 - server_module - INFO - Tasks table Initiated....
+2025-11-28 17:33:36,808 - mcp.server.lowlevel.server - DEBUG - Initializing server 'ExpenseTracker'
+2025-11-28 17:33:36,808 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-28 17:33:36,809 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-28 17:33:36,809 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-28 17:33:36,809 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-28 17:33:36,809 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-28 17:33:36,809 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-28 17:33:36,809 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-28 17:33:36,814 - server_module - INFO - Tasks table Initiated....
+2025-11-28 17:33:39,199 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 17:33:39,199 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 17:33:39,200 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:33:41,794 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 17:33:41,794 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 17:33:41,796 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:34:35,111 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 17:34:35,112 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 17:34:35,120 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:34:41,867 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 17:34:41,867 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 17:34:41,871 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:37:21,977 - mcp.server.lowlevel.server - DEBUG - Initializing server 'TaskTracker'
+2025-11-28 17:37:21,977 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-28 17:37:21,977 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-28 17:37:21,978 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-28 17:37:21,978 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-28 17:37:21,978 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-28 17:37:21,978 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-28 17:37:21,978 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-28 17:37:21,981 - __main__ - INFO - Tasks table Initiated....
+2025-11-28 17:37:21,987 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-11-28 17:37:22,139 - mcp.server.streamable_http_manager - INFO - StreamableHTTP session manager started
+2025-11-28 17:39:27,262 - mcp.server.streamable_http_manager - DEBUG - Creating new transport
+2025-11-28 17:39:27,277 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: bf162a26f7a8458da93601d23a99bf5d
+2025-11-28 17:39:27,313 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 17:39:27,313 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"TaskTracker","version":"2.13.1"}}}\r\n\r\n'
+2025-11-28 17:39:27,313 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:39:27,313 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 17:39:27,364 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:39:27,365 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:39:27,379 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:39:27,382 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 17:39:27,382 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 17:39:27,385 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:39:27,385 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 17:39:27,385 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":1,"result":{"tools":[{"name":"add_task","description":"Add a task to the tasks database\\n\\nArgs:\\n    title: The name of the task.\\n    description: Detailed text about the task.\\n    due_date: Optional due date if specified.\\n    priority: Optional priority if specified.\\n    tags: Optional list of string if specified that can represent the task in a higher level.\\n    status: Optional status if specified (Pending, Done, Backlog, InProgress)","inputSchema":{"properties":{"title":{"type":"string"},"description":{"type":"string"},"due_date":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"priority":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"tags":{"default":[],"items":{"type":"string"},"type":"array"},"status":{"default":"Pending","type":"string"}},"required":["title","description"],"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}},{"name":"get_tasks","description":"\\"List all task entries from the tasks database.","inputSchema":{"properties":{},"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}}]}}\r\n\r\n'
+2025-11-28 17:39:27,386 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:39:27,386 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 17:39:27,389 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:39:27,389 - mcp.server.streamable_http - INFO - Terminating session: bf162a26f7a8458da93601d23a99bf5d
+2025-11-28 17:39:27,390 - mcp.server.streamable_http - DEBUG - Closing standalone SSE writer
+2025-11-28 17:39:27,390 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:39:27,390 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 17:41:22,780 - mcp.server.streamable_http_manager - DEBUG - Creating new transport
+2025-11-28 17:41:22,780 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: e717c5dc63774c0896d689a0725c8493
+2025-11-28 17:41:22,784 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 17:41:22,784 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"TaskTracker","version":"2.13.1"}}}\r\n\r\n'
+2025-11-28 17:41:22,785 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:41:22,785 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 17:41:22,789 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:41:22,790 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:41:22,792 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:41:22,792 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 17:41:22,792 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 17:41:22,822 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:41:22,823 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 17:41:22,823 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"{\\"status\\":\\"ok\\",\\"id\\":2}"}],"structuredContent":{"status":"ok","id":2},"isError":false}}\r\n\r\n'
+2025-11-28 17:41:22,824 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:41:22,833 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:41:22,835 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 17:41:22,836 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 17:41:22,836 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:41:22,837 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 17:41:22,837 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"add_task","description":"Add a task to the tasks database\\n\\nArgs:\\n    title: The name of the task.\\n    description: Detailed text about the task.\\n    due_date: Optional due date if specified.\\n    priority: Optional priority if specified.\\n    tags: Optional list of string if specified that can represent the task in a higher level.\\n    status: Optional status if specified (Pending, Done, Backlog, InProgress)","inputSchema":{"properties":{"title":{"type":"string"},"description":{"type":"string"},"due_date":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"priority":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"tags":{"default":[],"items":{"type":"string"},"type":"array"},"status":{"default":"Pending","type":"string"}},"required":["title","description"],"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}},{"name":"get_tasks","description":"\\"List all task entries from the tasks database.","inputSchema":{"properties":{},"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}}]}}\r\n\r\n'
+2025-11-28 17:41:22,838 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:41:22,838 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 17:41:22,845 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:41:22,845 - mcp.server.streamable_http - INFO - Terminating session: e717c5dc63774c0896d689a0725c8493
+2025-11-28 17:41:22,848 - mcp.server.streamable_http - DEBUG - Closing standalone SSE writer
+2025-11-28 17:41:22,848 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:41:22,849 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 17:42:29,363 - mcp.server.streamable_http_manager - DEBUG - Creating new transport
+2025-11-28 17:42:29,363 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: 922c8ec1965140c89d7b6b3836062b50
+2025-11-28 17:42:29,367 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 17:42:29,367 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"TaskTracker","version":"2.13.1"}}}\r\n\r\n'
+2025-11-28 17:42:29,368 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:42:29,368 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 17:42:29,374 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:42:29,374 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:42:29,381 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:42:29,384 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 17:42:29,384 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 17:42:29,384 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:42:29,384 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 17:42:29,384 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"[{\\"id\\":1,\\"title\\":\\"Medicines for night\\",\\"description\\":\\"Sinus prescriptions\\",\\"due_date\\":null,\\"priority\\":null,\\"tags\\":\\"tablets,health\\",\\"status\\":\\"Pending\\"},{\\"id\\":2,\\"title\\":\\"Go for a walk\\",\\"description\\":\\"Follow doctor\'s advice to go for a walk daily to reduce sinus issues.\\",\\"due_date\\":\\"2025-11-28\\",\\"priority\\":\\"Low\\",\\"tags\\":\\"health,exercise\\",\\"status\\":\\"Pending\\"}]"}],"isError":false}}\r\n\r\n'
+2025-11-28 17:42:29,390 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:42:29,390 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 17:42:29,398 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:42:29,403 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 17:42:29,403 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 17:42:29,404 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 17:42:29,405 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 17:42:29,405 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"add_task","description":"Add a task to the tasks database\\n\\nArgs:\\n    title: The name of the task.\\n    description: Detailed text about the task.\\n    due_date: Optional due date if specified.\\n    priority: Optional priority if specified.\\n    tags: Optional list of string if specified that can represent the task in a higher level.\\n    status: Optional status if specified (Pending, Done, Backlog, InProgress)","inputSchema":{"properties":{"title":{"type":"string"},"description":{"type":"string"},"due_date":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"priority":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"tags":{"default":[],"items":{"type":"string"},"type":"array"},"status":{"default":"Pending","type":"string"}},"required":["title","description"],"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}},{"name":"get_tasks","description":"\\"List all task entries from the tasks database.","inputSchema":{"properties":{},"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}}]}}\r\n\r\n'
+2025-11-28 17:42:29,407 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:42:29,407 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 17:42:29,408 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 17:42:29,408 - mcp.server.streamable_http - INFO - Terminating session: 922c8ec1965140c89d7b6b3836062b50
+2025-11-28 17:42:29,415 - mcp.server.streamable_http - DEBUG - Closing standalone SSE writer
+2025-11-28 17:42:29,416 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 17:42:29,419 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 18:06:30,431 - mcp.server.streamable_http_manager - DEBUG - Creating new transport
+2025-11-28 18:06:30,450 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: 094792e6cce9485194169f32faadb308
+2025-11-28 18:06:30,497 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 18:06:30,498 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"TaskTracker","version":"2.13.1"}}}\r\n\r\n'
+2025-11-28 18:06:30,500 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:06:30,524 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:06:30,529 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:06:30,535 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:06:30,539 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 18:06:30,540 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 18:06:30,591 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 18:06:30,592 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 18:06:30,593 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"{\\"status\\":\\"ok\\",\\"id\\":3}"}],"structuredContent":{"status":"ok","id":3},"isError":false}}\r\n\r\n'
+2025-11-28 18:06:30,595 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:06:30,600 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 18:06:30,607 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:06:30,610 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 18:06:30,610 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 18:06:30,613 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 18:06:30,614 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 18:06:30,615 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"add_task","description":"Add a task to the tasks database\\n\\nArgs:\\n    title: The name of the task.\\n    description: Detailed text about the task.\\n    due_date: Optional due date if specified.\\n    priority: Optional priority if specified.\\n    tags: Optional list of string if specified that can represent the task in a higher level.\\n    status: Optional status if specified (Pending, Done, Backlog, InProgress)","inputSchema":{"properties":{"title":{"type":"string"},"description":{"type":"string"},"due_date":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"priority":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"tags":{"default":[],"items":{"type":"string"},"type":"array"},"status":{"default":"Pending","type":"string"}},"required":["title","description"],"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}},{"name":"get_tasks","description":"\\"List all task entries from the tasks database.","inputSchema":{"properties":{},"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}}]}}\r\n\r\n'
+2025-11-28 18:06:30,616 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:06:30,617 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 18:06:30,622 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:06:30,623 - mcp.server.streamable_http - INFO - Terminating session: 094792e6cce9485194169f32faadb308
+2025-11-28 18:06:30,624 - mcp.server.streamable_http - DEBUG - Closing standalone SSE writer
+2025-11-28 18:06:30,624 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:06:45,262 - mcp.server.streamable_http_manager - DEBUG - Creating new transport
+2025-11-28 18:06:45,264 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: 459cb1be9e5d47e4b3d13653f1b0179e
+2025-11-28 18:06:45,267 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 18:06:45,267 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"TaskTracker","version":"2.13.1"}}}\r\n\r\n'
+2025-11-28 18:06:45,268 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:06:45,269 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 18:06:45,274 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:06:45,278 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:06:45,283 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:06:45,288 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 18:06:45,288 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 18:06:45,296 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 18:06:45,296 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 18:06:45,297 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"[{\\"id\\":1,\\"title\\":\\"Medicines for night\\",\\"description\\":\\"Sinus prescriptions\\",\\"due_date\\":null,\\"priority\\":null,\\"tags\\":\\"tablets,health\\",\\"status\\":\\"Pending\\"},{\\"id\\":2,\\"title\\":\\"Go for a walk\\",\\"description\\":\\"Follow doctor\'s advice to go for a walk daily to reduce sinus issues.\\",\\"due_date\\":\\"2025-11-28\\",\\"priority\\":\\"Low\\",\\"tags\\":\\"health,exercise\\",\\"status\\":\\"Pending\\"},{\\"id\\":3,\\"title\\":\\"Work on personal Agent\\",\\"description\\":\\"Continue developing and refining the personal Agent project.\\",\\"due_date\\":\\"2026-01-28\\",\\"priority\\":\\"Medium\\",\\"tags\\":\\"work,project\\",\\"status\\":\\"InProgress\\"}]"}],"isError":false}}\r\n\r\n'
+2025-11-28 18:06:45,301 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:06:45,317 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:06:45,319 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 18:06:45,319 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 18:06:45,320 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 18:06:45,321 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 18:06:45,321 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"add_task","description":"Add a task to the tasks database\\n\\nArgs:\\n    title: The name of the task.\\n    description: Detailed text about the task.\\n    due_date: Optional due date if specified.\\n    priority: Optional priority if specified.\\n    tags: Optional list of string if specified that can represent the task in a higher level.\\n    status: Optional status if specified (Pending, Done, Backlog, InProgress)","inputSchema":{"properties":{"title":{"type":"string"},"description":{"type":"string"},"due_date":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"priority":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"tags":{"default":[],"items":{"type":"string"},"type":"array"},"status":{"default":"Pending","type":"string"}},"required":["title","description"],"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}},{"name":"get_tasks","description":"\\"List all task entries from the tasks database.","inputSchema":{"properties":{},"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}}]}}\r\n\r\n'
+2025-11-28 18:06:45,323 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:06:45,324 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 18:06:45,329 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:06:45,329 - mcp.server.streamable_http - INFO - Terminating session: 459cb1be9e5d47e4b3d13653f1b0179e
+2025-11-28 18:06:45,331 - mcp.server.streamable_http - DEBUG - Closing standalone SSE writer
+2025-11-28 18:06:45,333 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:06:45,333 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 18:25:35,444 - mcp.server.streamable_http_manager - DEBUG - Creating new transport
+2025-11-28 18:25:35,452 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: 96d81d9833474f21a11d0b0040cfa751
+2025-11-28 18:25:35,482 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 18:25:35,484 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"TaskTracker","version":"2.13.1"}}}\r\n\r\n'
+2025-11-28 18:25:35,485 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:25:35,489 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 18:25:35,500 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:25:35,501 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:25:35,508 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:25:35,514 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 18:25:35,514 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 18:25:35,539 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 18:25:35,540 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 18:25:35,540 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"{\\"status\\":\\"ok\\",\\"id\\":4}"}],"structuredContent":{"status":"ok","id":4},"isError":false}}\r\n\r\n'
+2025-11-28 18:25:35,541 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:25:35,545 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 18:25:35,555 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:25:35,567 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 18:25:35,567 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 18:25:35,570 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 18:25:35,571 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 18:25:35,571 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"add_task","description":"Add a task to the tasks database\\n\\nArgs:\\n    title: The name of the task.\\n    description: Detailed text about the task.\\n    due_date: Optional due date if specified.\\n    priority: Optional priority if specified.\\n    tags: Optional list of string if specified that can represent the task in a higher level.\\n    status: Optional status if specified (Pending, Done, Backlog, InProgress)","inputSchema":{"properties":{"title":{"type":"string"},"description":{"type":"string"},"due_date":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"priority":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"tags":{"default":[],"items":{"type":"string"},"type":"array"},"status":{"default":"Pending","type":"string"}},"required":["title","description"],"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}},{"name":"get_tasks","description":"\\"List all task entries from the tasks database.","inputSchema":{"properties":{},"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}}]}}\r\n\r\n'
+2025-11-28 18:25:35,572 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 18:25:35,577 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 18:25:35,586 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 18:25:35,586 - mcp.server.streamable_http - INFO - Terminating session: 96d81d9833474f21a11d0b0040cfa751
+2025-11-28 18:25:35,587 - mcp.server.streamable_http - DEBUG - Closing standalone SSE writer
+2025-11-28 18:25:35,588 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:20:33,446 - mcp.server.streamable_http_manager - DEBUG - Creating new transport
+2025-11-28 19:20:33,464 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: ae83d9e4ba2a4d9891cf2f32c0a5ece6
+2025-11-28 19:20:33,512 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:20:33,512 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"TaskTracker","version":"2.13.1"}}}\r\n\r\n'
+2025-11-28 19:20:33,514 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:20:33,531 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:20:33,534 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:20:33,542 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:20:33,598 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 19:20:33,598 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 19:20:33,617 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 19:20:33,618 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:20:33,618 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"[{\\"id\\":1,\\"title\\":\\"Medicines for night\\",\\"description\\":\\"Sinus prescriptions\\",\\"due_date\\":null,\\"priority\\":null,\\"tags\\":\\"tablets,health\\",\\"status\\":\\"Pending\\"},{\\"id\\":2,\\"title\\":\\"Go for a walk\\",\\"description\\":\\"Follow doctor\'s advice to go for a walk daily to reduce sinus issues.\\",\\"due_date\\":\\"2025-11-28\\",\\"priority\\":\\"Low\\",\\"tags\\":\\"health,exercise\\",\\"status\\":\\"Pending\\"},{\\"id\\":3,\\"title\\":\\"Work on personal Agent\\",\\"description\\":\\"Continue developing and refining the personal Agent project.\\",\\"due_date\\":\\"2026-01-28\\",\\"priority\\":\\"Medium\\",\\"tags\\":\\"work,project\\",\\"status\\":\\"InProgress\\"},{\\"id\\":4,\\"title\\":\\"Sleep for two hours\\",\\"description\\":\\"Take a short rest to recharge.\\",\\"due_date\\":null,\\"priority\\":\\"Low\\",\\"tags\\":\\"health,rest\\",\\"status\\":\\"Pending\\"}]"}],"isError":false}}\r\n\r\n'
+2025-11-28 19:20:33,619 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:20:33,620 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:20:33,627 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:20:33,629 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 19:20:33,629 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 19:20:33,630 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 19:20:33,632 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:20:33,632 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"add_task","description":"Add a task to the tasks database\\n\\nArgs:\\n    title: The name of the task.\\n    description: Detailed text about the task.\\n    due_date: Optional due date if specified.\\n    priority: Optional priority if specified.\\n    tags: Optional list of string if specified that can represent the task in a higher level.\\n    status: Optional status if specified (Pending, Done, Backlog, InProgress)","inputSchema":{"properties":{"title":{"type":"string"},"description":{"type":"string"},"due_date":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"priority":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"tags":{"default":[],"items":{"type":"string"},"type":"array"},"status":{"default":"Pending","type":"string"}},"required":["title","description"],"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}},{"name":"get_tasks","description":"\\"List all task entries from the tasks database.","inputSchema":{"properties":{},"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}}]}}\r\n\r\n'
+2025-11-28 19:20:33,632 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:20:33,634 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:20:33,637 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:20:33,638 - mcp.server.streamable_http - INFO - Terminating session: ae83d9e4ba2a4d9891cf2f32c0a5ece6
+2025-11-28 19:20:33,639 - mcp.server.streamable_http - DEBUG - Closing standalone SSE writer
+2025-11-28 19:20:33,643 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:20:33,643 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:22:13,947 - mcp.server.streamable_http_manager - DEBUG - Creating new transport
+2025-11-28 19:22:13,948 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: cf1d8b8644654753ae819c41f763d039
+2025-11-28 19:22:13,953 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:22:13,953 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"TaskTracker","version":"2.13.1"}}}\r\n\r\n'
+2025-11-28 19:22:13,954 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:22:13,954 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:22:13,962 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:22:13,965 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:22:13,970 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:22:14,502 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 19:22:14,502 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 19:22:14,503 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 19:22:14,503 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:22:14,503 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"[{\\"id\\":1,\\"title\\":\\"Medicines for night\\",\\"description\\":\\"Sinus prescriptions\\",\\"due_date\\":null,\\"priority\\":null,\\"tags\\":\\"tablets,health\\",\\"status\\":\\"Pending\\"},{\\"id\\":2,\\"title\\":\\"Go for a walk\\",\\"description\\":\\"Follow doctor\'s advice to go for a walk daily to reduce sinus issues.\\",\\"due_date\\":\\"2025-11-28\\",\\"priority\\":\\"Low\\",\\"tags\\":\\"health,exercise\\",\\"status\\":\\"Pending\\"},{\\"id\\":3,\\"title\\":\\"Work on personal Agent\\",\\"description\\":\\"Continue developing and refining the personal Agent project.\\",\\"due_date\\":\\"2026-01-28\\",\\"priority\\":\\"Medium\\",\\"tags\\":\\"work,project\\",\\"status\\":\\"InProgress\\"},{\\"id\\":4,\\"title\\":\\"Sleep for two hours\\",\\"description\\":\\"Take a short rest to recharge.\\",\\"due_date\\":null,\\"priority\\":\\"Low\\",\\"tags\\":\\"health,rest\\",\\"status\\":\\"Pending\\"}]"}],"isError":false}}\r\n\r\n'
+2025-11-28 19:22:14,504 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:22:14,504 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:22:14,510 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:22:14,513 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 19:22:14,513 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 19:22:14,513 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 19:22:14,514 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:22:14,514 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"add_task","description":"Add a task to the tasks database\\n\\nArgs:\\n    title: The name of the task.\\n    description: Detailed text about the task.\\n    due_date: Optional due date if specified.\\n    priority: Optional priority if specified.\\n    tags: Optional list of string if specified that can represent the task in a higher level.\\n    status: Optional status if specified (Pending, Done, Backlog, InProgress)","inputSchema":{"properties":{"title":{"type":"string"},"description":{"type":"string"},"due_date":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"priority":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"tags":{"default":[],"items":{"type":"string"},"type":"array"},"status":{"default":"Pending","type":"string"}},"required":["title","description"],"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}},{"name":"get_tasks","description":"\\"List all task entries from the tasks database.","inputSchema":{"properties":{},"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}}]}}\r\n\r\n'
+2025-11-28 19:22:14,515 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:22:14,520 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:22:14,520 - mcp.server.streamable_http - INFO - Terminating session: cf1d8b8644654753ae819c41f763d039
+2025-11-28 19:22:14,521 - mcp.server.streamable_http - DEBUG - Closing standalone SSE writer
+2025-11-28 19:22:14,523 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:22:14,526 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:22:58,092 - mcp.server.streamable_http_manager - DEBUG - Creating new transport
+2025-11-28 19:22:58,093 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: ddba8c3313d84c7a89d638266727dab4
+2025-11-28 19:22:58,097 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:22:58,098 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"TaskTracker","version":"2.13.1"}}}\r\n\r\n'
+2025-11-28 19:22:58,098 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:22:58,099 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:22:58,102 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:22:58,103 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:22:58,112 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:22:58,115 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 19:22:58,115 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 19:22:58,117 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 19:22:58,117 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:22:58,117 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"[{\\"id\\":1,\\"title\\":\\"Medicines for night\\",\\"description\\":\\"Sinus prescriptions\\",\\"due_date\\":null,\\"priority\\":null,\\"tags\\":\\"tablets,health\\",\\"status\\":\\"Pending\\"},{\\"id\\":2,\\"title\\":\\"Go for a walk\\",\\"description\\":\\"Follow doctor\'s advice to go for a walk daily to reduce sinus issues.\\",\\"due_date\\":\\"2025-11-28\\",\\"priority\\":\\"Low\\",\\"tags\\":\\"health,exercise\\",\\"status\\":\\"Pending\\"},{\\"id\\":3,\\"title\\":\\"Work on personal Agent\\",\\"description\\":\\"Continue developing and refining the personal Agent project.\\",\\"due_date\\":\\"2026-01-28\\",\\"priority\\":\\"Medium\\",\\"tags\\":\\"work,project\\",\\"status\\":\\"InProgress\\"},{\\"id\\":4,\\"title\\":\\"Sleep for two hours\\",\\"description\\":\\"Take a short rest to recharge.\\",\\"due_date\\":null,\\"priority\\":\\"Low\\",\\"tags\\":\\"health,rest\\",\\"status\\":\\"Pending\\"}]"}],"isError":false}}\r\n\r\n'
+2025-11-28 19:22:58,118 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:22:58,126 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:22:58,129 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 19:22:58,129 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 19:22:58,131 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 19:22:58,132 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:22:58,132 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"add_task","description":"Add a task to the tasks database\\n\\nArgs:\\n    title: The name of the task.\\n    description: Detailed text about the task.\\n    due_date: Optional due date if specified.\\n    priority: Optional priority if specified.\\n    tags: Optional list of string if specified that can represent the task in a higher level.\\n    status: Optional status if specified (Pending, Done, Backlog, InProgress)","inputSchema":{"properties":{"title":{"type":"string"},"description":{"type":"string"},"due_date":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"priority":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"tags":{"default":[],"items":{"type":"string"},"type":"array"},"status":{"default":"Pending","type":"string"}},"required":["title","description"],"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}},{"name":"get_tasks","description":"\\"List all task entries from the tasks database.","inputSchema":{"properties":{},"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}}]}}\r\n\r\n'
+2025-11-28 19:22:58,133 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:22:58,133 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:22:58,138 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:22:58,138 - mcp.server.streamable_http - INFO - Terminating session: ddba8c3313d84c7a89d638266727dab4
+2025-11-28 19:22:58,141 - mcp.server.streamable_http - DEBUG - Closing standalone SSE writer
+2025-11-28 19:22:58,143 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:22:58,144 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:23:38,778 - mcp.server.streamable_http_manager - DEBUG - Creating new transport
+2025-11-28 19:23:38,779 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: 203d589c766541efae06761206c16a35
+2025-11-28 19:23:38,782 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:23:38,783 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"TaskTracker","version":"2.13.1"}}}\r\n\r\n'
+2025-11-28 19:23:38,784 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:23:38,786 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:23:38,793 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:23:38,794 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:23:38,801 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:23:38,804 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-28 19:23:38,805 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-28 19:23:38,809 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 19:23:38,810 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:23:38,810 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"[{\\"id\\":1,\\"title\\":\\"Medicines for night\\",\\"description\\":\\"Sinus prescriptions\\",\\"due_date\\":null,\\"priority\\":null,\\"tags\\":\\"tablets,health\\",\\"status\\":\\"Pending\\"},{\\"id\\":2,\\"title\\":\\"Go for a walk\\",\\"description\\":\\"Follow doctor\'s advice to go for a walk daily to reduce sinus issues.\\",\\"due_date\\":\\"2025-11-28\\",\\"priority\\":\\"Low\\",\\"tags\\":\\"health,exercise\\",\\"status\\":\\"Pending\\"},{\\"id\\":3,\\"title\\":\\"Work on personal Agent\\",\\"description\\":\\"Continue developing and refining the personal Agent project.\\",\\"due_date\\":\\"2026-01-28\\",\\"priority\\":\\"Medium\\",\\"tags\\":\\"work,project\\",\\"status\\":\\"InProgress\\"},{\\"id\\":4,\\"title\\":\\"Sleep for two hours\\",\\"description\\":\\"Take a short rest to recharge.\\",\\"due_date\\":null,\\"priority\\":\\"Low\\",\\"tags\\":\\"health,rest\\",\\"status\\":\\"Pending\\"}]"}],"isError":false}}\r\n\r\n'
+2025-11-28 19:23:38,811 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:23:38,813 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:23:38,817 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:23:38,820 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-28 19:23:38,820 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-28 19:23:38,821 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-28 19:23:38,822 - mcp.server.streamable_http - DEBUG - Closing SSE writer
+2025-11-28 19:23:38,822 - sse_starlette.sse - DEBUG - chunk: b'event: message\r\ndata: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"add_task","description":"Add a task to the tasks database\\n\\nArgs:\\n    title: The name of the task.\\n    description: Detailed text about the task.\\n    due_date: Optional due date if specified.\\n    priority: Optional priority if specified.\\n    tags: Optional list of string if specified that can represent the task in a higher level.\\n    status: Optional status if specified (Pending, Done, Backlog, InProgress)","inputSchema":{"properties":{"title":{"type":"string"},"description":{"type":"string"},"due_date":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"priority":{"anyOf":[{"type":"string"},{"type":"null"}],"default":null},"tags":{"default":[],"items":{"type":"string"},"type":"array"},"status":{"default":"Pending","type":"string"}},"required":["title","description"],"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}},{"name":"get_tasks","description":"\\"List all task entries from the tasks database.","inputSchema":{"properties":{},"type":"object"},"_meta":{"_fastmcp":{"tags":[]}}}]}}\r\n\r\n'
+2025-11-28 19:23:38,825 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:23:38,831 - mcp.server.streamable_http_manager - DEBUG - Session already exists, handling request directly
+2025-11-28 19:23:38,831 - mcp.server.streamable_http - INFO - Terminating session: 203d589c766541efae06761206c16a35
+2025-11-28 19:23:38,832 - mcp.server.streamable_http - DEBUG - Closing standalone SSE writer
+2025-11-28 19:23:38,833 - sse_starlette.sse - DEBUG - Got event: http.disconnect. Stop streaming.
+2025-11-28 19:23:38,833 - asyncio - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\satya\AppData\Roaming\uv\python\cpython-3.10.16-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-11-28 19:27:20,140 - mcp.server.streamable_http_manager - INFO - StreamableHTTP session manager shutting down
+2025-11-29 13:51:04,868 - mcp.server.lowlevel.server - DEBUG - Initializing server 'PersonaTracker'
+2025-11-29 13:51:04,869 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-29 13:51:04,869 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-29 13:51:04,869 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-29 13:51:04,869 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-29 13:51:04,869 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-29 13:51:04,869 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-29 13:51:04,869 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-29 13:51:04,882 - server_module - INFO - Tasks table Initiated....
+2025-11-29 13:51:04,887 - server_module - INFO - Notes table Initiated .....
+2025-11-29 13:51:27,460 - mcp.server.lowlevel.server - DEBUG - Initializing server 'PersonaTracker'
+2025-11-29 13:51:27,460 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-29 13:51:27,460 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-29 13:51:27,460 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-29 13:51:27,460 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-29 13:51:27,460 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-29 13:51:27,460 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-29 13:51:27,460 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-29 13:51:27,471 - server_module - INFO - Tasks table Initiated....
+2025-11-29 13:51:27,472 - server_module - INFO - Notes table Initiated .....
+2025-11-29 13:51:40,039 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-29 13:51:40,039 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-29 13:51:40,040 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:52:30,367 - mcp.server.lowlevel.server - DEBUG - Initializing server 'PersonaTracker'
+2025-11-29 13:52:30,367 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-29 13:52:30,367 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-29 13:52:30,367 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-29 13:52:30,367 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-29 13:52:30,368 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-29 13:52:30,368 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-29 13:52:30,369 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-29 13:52:30,378 - server_module - INFO - Tasks table Initiated....
+2025-11-29 13:52:30,379 - server_module - INFO - Notes table Initiated .....
+2025-11-29 13:52:31,670 - mcp.server.lowlevel.server - DEBUG - Initializing server 'PersonaTracker'
+2025-11-29 13:52:31,670 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-29 13:52:31,670 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-29 13:52:31,670 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-29 13:52:31,670 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-29 13:52:31,670 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-29 13:52:31,670 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-29 13:52:31,670 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-29 13:52:31,681 - server_module - INFO - Tasks table Initiated....
+2025-11-29 13:52:31,683 - server_module - INFO - Notes table Initiated .....
+2025-11-29 13:52:33,620 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-29 13:52:33,620 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-29 13:52:33,620 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:52:38,680 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 13:52:38,680 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 13:52:38,731 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:53:49,124 - mcp.server.lowlevel.server - DEBUG - Initializing server 'PersonaTracker'
+2025-11-29 13:53:49,124 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-29 13:53:49,124 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-29 13:53:49,124 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-29 13:53:49,124 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-29 13:53:49,124 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-29 13:53:49,124 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-29 13:53:49,124 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-29 13:53:49,132 - server_module - INFO - Tasks table Initiated....
+2025-11-29 13:53:49,132 - server_module - INFO - Notes table Initiated .....
+2025-11-29 13:53:49,705 - mcp.server.lowlevel.server - DEBUG - Initializing server 'PersonaTracker'
+2025-11-29 13:53:49,706 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-29 13:53:49,706 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-29 13:53:49,707 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-29 13:53:49,707 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-29 13:53:49,707 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-29 13:53:49,707 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-29 13:53:49,707 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-29 13:53:49,713 - server_module - INFO - Tasks table Initiated....
+2025-11-29 13:53:49,714 - server_module - INFO - Notes table Initiated .....
+2025-11-29 13:53:53,480 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-29 13:53:53,481 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-29 13:53:53,481 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:53:56,625 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 13:53:56,625 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 13:53:56,693 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:56:34,333 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 13:56:34,335 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 13:56:34,338 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:56:43,032 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 13:56:43,033 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 13:56:43,038 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:57:00,067 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 13:57:00,067 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 13:57:00,068 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:57:33,147 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 13:57:33,147 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 13:57:33,154 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:57:43,992 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 13:57:43,992 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 13:57:43,996 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:57:56,464 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 13:57:56,464 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 13:57:56,467 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:58:52,436 - mcp.server.lowlevel.server - DEBUG - Initializing server 'PersonaTracker'
+2025-11-29 13:58:52,436 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-29 13:58:52,436 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-29 13:58:52,436 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-29 13:58:52,436 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-29 13:58:52,436 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-29 13:58:52,436 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-29 13:58:52,436 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-29 13:58:52,442 - server_module - INFO - Tasks table Initiated....
+2025-11-29 13:58:52,442 - server_module - INFO - Notes table Initiated .....
+2025-11-29 13:58:58,225 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-29 13:58:58,226 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-29 13:58:58,226 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:59:02,710 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 13:59:02,710 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 13:59:02,760 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 13:59:25,062 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 13:59:25,062 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 13:59:25,062 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 14:02:12,931 - mcp.server.lowlevel.server - DEBUG - Initializing server 'PersonaTracker'
+2025-11-29 14:02:12,931 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-11-29 14:02:12,932 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-11-29 14:02:12,932 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-11-29 14:02:12,932 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-11-29 14:02:12,932 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-11-29 14:02:12,932 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-11-29 14:02:12,932 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-11-29 14:02:12,944 - server_module - INFO - Tasks table Initiated....
+2025-11-29 14:02:12,945 - server_module - INFO - Notes table Initiated .....
+2025-11-29 14:02:17,270 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-11-29 14:02:17,270 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-11-29 14:02:17,271 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 14:02:20,467 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 14:02:20,467 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 14:02:20,508 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 14:02:33,901 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 14:02:33,901 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 14:02:33,901 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 14:02:46,929 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 14:02:46,931 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 14:02:46,934 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 14:02:56,649 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 14:02:56,649 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 14:02:56,649 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 14:03:05,215 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 14:03:05,215 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 14:03:05,223 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 14:03:13,290 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 14:03:13,290 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 14:03:13,290 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 14:04:35,074 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 14:04:35,074 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 14:04:35,077 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-11-29 14:05:25,988 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-11-29 14:05:25,988 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-11-29 14:05:25,993 - mcp.server.lowlevel.server - DEBUG - Response sent
