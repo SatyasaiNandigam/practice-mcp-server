@@ -14,3 +14,7 @@ wheels/
 
 credentials.json
 token.json
+
+.env
+
+database
