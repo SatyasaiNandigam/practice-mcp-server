@@ -9,6 +9,9 @@ import os
 import logging
 from datetime import datetime, timedelta
 from mcp_app import mcp
+from dotenv import load_dotenv
+
+load_dotenv()
 
 current_dir = os.path.dirname(__file__)
 parent_dir = os.path.dirname(current_dir)
@@ -16,7 +19,7 @@ parent_dir = os.path.dirname(current_dir)
 GOOGLE_TOKEN_PATH = os.path.join(parent_dir, "token.json")
 GOOGLE_CREDENTIALS_PATH = os.path.join(parent_dir, "credentials.json")
 
-SCOPES = ["https://www.googleapis.com/auth/calendar"]
+SCOPES = os.getenv("SCOPES", '["https://www.googleapis.com/auth/calendar"]')
 
 
 

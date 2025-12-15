@@ -1,19 +1,5 @@
 import logging
-from datetime import datetime, timedelta
-
-from google.auth.transport.requests import Request
-from google.oauth2.credentials import Credentials
-from google_auth_oauthlib.flow import InstalledAppFlow
-from googleapiclient.discovery import build
-import pytz
-from dotenv import load_dotenv
-
-load_dotenv()
-
-GOOGLE_TOKEN_PATH = os.path.join(os.path.dirname(__file__), "token.json")
-GOOGLE_CREDENTIALS_PATH = os.path.join(os.path.dirname(__file__), "credentials.json")
-
-SCOPES = os.getenv("SCOPES", '["https://www.googleapis.com/auth/calendar"]')
+from mcp_app import mcp
 
 import tools.calendar_tools
 import tools.notes_tools
