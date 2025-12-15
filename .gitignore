@@ -8,3 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
+
+# no db files to track
+*.db
+
+credentials.json
+token.json
+
+.env
+
+database

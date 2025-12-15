@@ -5,5 +5,17 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "bs4>=0.0.2",
+    "dateparser>=1.2.2",
     "fastmcp>=2.13.1",
+    "google-api-python-client>=2.187.0",
+    "google-auth>=2.43.0",
+    "google-auth-httplib2>=0.2.1",
+    "google-auth-oauthlib>=1.2.2",
+    "llama-index>=0.14.10",
+    "llama-index-embeddings-openai>=0.5.1",
+    "llama-index-vector-stores-qdrant>=0.9.0",
+    "pytz>=2025.2",
+    "qdrant-client>=1.16.1",
+    "tzlocal>=5.3.1",
 ]
