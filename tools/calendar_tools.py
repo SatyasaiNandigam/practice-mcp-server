@@ -19,8 +19,7 @@ parent_dir = os.path.dirname(current_dir)
 GOOGLE_TOKEN_PATH = os.path.join(parent_dir, "token.json")
 GOOGLE_CREDENTIALS_PATH = os.path.join(parent_dir, "credentials.json")
 
-SCOPES = os.getenv("SCOPES", '["https://www.googleapis.com/auth/calendar"]')
-
+SCOPES = os.getenv("SCOPES", '')
 
 
 logger = logging.getLogger(__name__)

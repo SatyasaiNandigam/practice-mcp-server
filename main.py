@@ -10,7 +10,7 @@ import tools.semantic_search_tools
 # Configure your internal logging
 logging.basicConfig(
     filename='app.log',
-    level=logging.DEBUG, # Often set to DEBUG for file logging
+    level=logging.INFO, # Often set to DEBUG for file logging
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
 )
 
